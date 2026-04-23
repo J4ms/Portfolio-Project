@@ -1,0 +1,113 @@
+/* About Section - Premium Glassmorphism Design */
+.about-section {
+  padding: var(--spacing-3xl) 0;
+  position: relative;
+}
+
+.about-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 var(--spacing-lg);
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-2xl);
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .about-content {
+    grid-template-columns: 1fr 1.5fr;
+    gap: var(--spacing-3xl);
+  }
+}
+
+.about-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.about-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  background: linear-gradient(135deg, var(--gradient-primary-start), var(--gradient-primary-end));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.about-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.about-text-wrapper {
+  position: relative;
+  padding: var(--spacing-lg);
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--glass-shadow);
+}
+
+.about-text {
+  font-size: 1.125rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin: 0;
+  font-weight: 400;
+}
+
+/* Gradient accent line */
+.about-accent-line {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(180deg, var(--gradient-primary-start), var(--gradient-primary-end));
+  border-radius: var(--radius-lg) 0 0 var(--radius-lg);
+}
+
+/* Floating background elements */
+.about-section::before {
+  content: '';
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: linear-gradient(135deg, var(--gradient-accent-start), var(--gradient-accent-end));
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.2;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+/* Mobile adjustments */
+@media (max-width: 767px) {
+  .about-container {
+    padding: 0 var(--spacing-md);
+  }
+
+  .about-text-wrapper {
+    padding: var(--spacing-md);
+  }
+
+  .about-text {
+    font-size: 1rem;
+  }
+}

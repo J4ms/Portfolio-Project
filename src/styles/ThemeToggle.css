@@ -1,0 +1,68 @@
+/* Theme Toggle - Premium Glassmorphism Design */
+.theme-toggle {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-base);
+  border-radius: var(--radius-md);
+}
+
+.theme-toggle:hover {
+  background: var(--bg-surface-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.2);
+}
+
+.theme-toggle:focus {
+  outline: 2px solid var(--gradient-primary-start);
+  outline-offset: 2px;
+}
+
+.icon-container {
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.icon {
+  width: 100%;
+  height: 100%;
+  color: var(--text-primary);
+  transition: all var(--transition-base);
+}
+
+/* Rotation animation for theme switch */
+.icon-container.rotated {
+  animation: rotate 0.5s ease-in-out;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Sun icon specific styles */
+.sun-icon {
+  color: #f39c12;
+}
+
+/* Moon icon specific styles */
+.moon-icon {
+  color: #9b59b6;
+}
